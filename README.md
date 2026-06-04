@@ -6,7 +6,7 @@ This repository documents the technical workflow and lessons learned from MEP BI
 
 ## Why MEP Coordination Fails Without BIM
 
-Mechanical, electrical, and plumbing systems share the same ceiling voids, shaft spaces, and plant rooms. Without a coordinated 3D model that combines all discipline inputs, conflicts between systems are discovered by installation crews — not engineers. The cost of resolving a field clash is typically 10–15x the cost of resolving the same conflict in a BIM model.
+Mechanical, electrical, and plumbing systems share the same ceiling voids, shaft spaces, and plant rooms. Without a coordinated 3D model that combines all discipline inputs, conflicts between systems are discovered by installation crews  not engineers. The cost of resolving a field clash is typically 10–15x the cost of resolving the same conflict in a BIM model.
 
 The most common coordination failures:
 - HVAC ductwork routed through structural beam zones
@@ -19,10 +19,10 @@ The most common coordination failures:
 ## The MEP BIM Coordination Workflow
 
 **Step 1 - Discipline Model Development**
-Mechanical, electrical, plumbing, and fire protection systems are each modeled in Revit to the project's required LOD. All four disciplines must be modeled in 3D — partial 3D coordination produces false confidence.
+Mechanical, electrical, plumbing, and fire protection systems are each modeled in Revit to the project's required LOD. All four disciplines must be modeled in 3D  partial 3D coordination produces false confidence.
 
 **Step 2 - Federated Model Assembly**
-All discipline models are combined into a single federated Navisworks model. This is the environment where coordination happens — not separate discipline reviews.
+All discipline models are combined into a single federated Navisworks model. This is the environment where coordination happens  not separate discipline reviews.
 
 **Step 3 - Clash Detection Runs**
 Automated clash detection identifies hard clashes (physical overlaps), soft clashes (clearance violations), and workflow clashes (installation sequence conflicts). Reports generated at this stage document every conflict with location, severity, and responsible discipline.
